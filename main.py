@@ -15,7 +15,7 @@ launch rather than a bundled dump:
     real-reserves order cap allows a round trip of at least 0.01 SOL.
 
 Exits are fast: take profit at +30%, stop at -10%, leave at once if
-the creator sells, and never hold more than 8 slots. Most launches
+the creator sells, and never hold more than 5 slots. Most launches
 fade within slots, so the scalp takes the first continuation move
 and refuses to ride a launch down.
 
@@ -56,7 +56,7 @@ FILLER2_LAMPORTS = 11_000_000
 # --- exits ---
 TAKE_PROFIT = 0.30
 STOP_LOSS = -0.10
-MAX_HOLD_SLOTS = 8
+MAX_HOLD_SLOTS = 5
 # --- pacing + risk ---
 PACE_SLOTS_PER_TRIP = 3400
 KILL_DRAWDOWN = 0.10
